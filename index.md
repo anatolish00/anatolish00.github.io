@@ -29,6 +29,10 @@ You can find my (slightly outdated) CV [here](cv.pdf).
 
 ## Preprints
 
+- S. Grushevsky, A. Shatsila, *The $\Gamma_{00}$ conjecture and hyperelliptic Jacobians* (2026). [[arXiv version]](https://arxiv.org/abs/2612.06158)
+
+- P. Borówka, A. Shatsila, *Generic Prym-Torelli theorem for cyclic coverings* (2026). [[arXiv version]](https://arxiv.org/abs/2611.40838)
+
 - P. Borówka, P. Grossi, A. Shatsila, *Hyperelliptic curves on $(1,d)$ abelian surfaces for $d\leq 15$* (2026). [[arXiv version]](https://arxiv.org/abs/2610.40989)
 
 - A. Shatsila, *Theta-duality and Prym-Torelli for cyclic covers of hyperelliptic curves* (2026). [[arXiv version]](https://arxiv.org/abs/2609.14135)
@@ -55,6 +59,6 @@ I enjoy doing triathlons. If you have a Strava account and want to connect, leav
 
 ---
 
-Last updated November 18, 2026.
+Last updated December 6, 2026.
 
 ---
